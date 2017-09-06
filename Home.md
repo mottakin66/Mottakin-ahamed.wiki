@@ -1,0 +1,2 @@
+Welcome to the Mottakin-ahamed wiki!
+Hi! I am Mottakin. I am dynamic, enthusiastic, reliable and quick learner. I always strive for quality working, I believe that can only be achieved with focused attitude and detail oriented approach. I tend to have a clear and prompt communication with my clients. 
